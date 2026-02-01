@@ -1,0 +1,3 @@
+Failed to load Whisper model: Numpy is not available
+Failed to load Whisper model: Numpy is not available
+Failed to load Whisper model: Numpy is not available
